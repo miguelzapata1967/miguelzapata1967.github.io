@@ -2,7 +2,7 @@
 // (from index.html in the English folder use src="Scripts/music-player.js").
 (() => {
   const script = document.currentScript;
-  const base = new URL('../Music/', script.src);   // English/Music, resolved from this script's own location
+  const base = new URL('../', script.src);   // mp3 files sit at the site root
   const tracks = [
     {title: 'Graceful Flow', file: 'Graceful Flow.mp3'},
     {title: 'Serenade in G', file: 'Serenade in G (1).mp3'},
